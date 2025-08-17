@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <title>Virtuális olvasójegy / Előzetes regisztráció</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #CBCABB;
+      color: #842B2D;
+      padding: 2rem;
+    }
+
+    .form-container {
+      background-color: white;
+      padding: 2rem;
+      border-radius: 8px;
+      max-width: 900px;
+      margin: auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      background-color: #842B2D;
+      color: white;
+      padding: 1rem;
+      border-radius: 6px;
+      font-size: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 4px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+
+    .form-row {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .form-row > div {
+      flex: 1;
+    }
+
+    .info-box {
+      font-size: 0.95rem;
+      margin-top: 1rem;
+      background-color: #f5f5f5;
+      padding: 1rem;
+      border-left: 4px solid #842B2D;
+      border-radius: 4px;
+    }
+
+    .form-buttons {
+      display: flex;
+      gap: 1rem;
+      justify-content: flex-start;
+      margin-top: 2rem;
+    }
+
+    .form-buttons button {
+      background-color: #842B2D;
+      color: white;
+      border: none;
+      padding: 0.6rem 1.2rem;
+      font-weight: bold;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .form-buttons button:hover {
+      background-color: #6c2323;
+    }
+
+    .note {
+      font-size: 0.9rem;
+      margin-top: 2rem;
+      line-height: 1.5;
+    }
+
+    .note a {
+      color: #842B2D;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h1>Virtuális olvasójegy igénylése vagy Előzetes online regisztráció</h1>
+
+    <p><strong>(Kérjük, válassza ki a megfelelőt a legördülő menüből! A szolgáltatásokról részletes információ <a href="#">honlapunkon</a> található.)</strong></p>
+    <p><strong>Amennyiben korábban beiratkozott olvasónk volt, kérjük, vegye fel velünk a kapcsolatot e-mailben (<a href="mailto:mtak@konyvtar.mta.hu">mtak@konyvtar.mta.hu</a>) vagy telefonon (06-1-411-6364)!</strong></p>
+    <p><em>A csillaggal jelölt mezők kitöltése kötelező.</em></p>
+
+    <form>
+      <label for="type">Olvasójegy típusa*</label>
+      <select id="type" required>
+        <option value="">-- Válasszon --</option>
+        <option>Virtuális olvasójegy</option>
+        <option>Előzetes regisztráció</option>
+      </select>
+
+      <div class="form-row">
+        <div>
+          <label for="name">Név*</label>
+          <input type="text" id="name" required>
+        </div>
+        <div>
+          <label for="birthdate">Születési dátum*</label>
+          <input type="text" id="birthdate" placeholder="ÉÉÉÉHHNN" required>
+        </div>
+      </div>
+
+      <label for="birthplace">Születési hely*</label>
+      <input type="text" id="birthplace" required>
+
+      <label for="birthname">Születési név (ha eltérő)</label>
+      <input type="text" id="birthname">
+
+      <label for="mother">Anyja születési neve*</label>
+      <input type="text" id="mother" required>
+
+      <p><strong>Kérjük az állandó lakcímének adatait adja meg!</strong></p>
+
+      <label for="city">Település*</label>
+      <input type="text" id="city" required>
+
+      <label for="address">Utca, házszám, emelet, ajtó*</label>
+      <input type="text" id="address" required>
+
+      <label for="zipcode">Irányítószám*</label>
+      <input type="text" id="zipcode" required>
+
+      <label for="email">E-mail cím*</label>
+      <input type="email" id="email" required>
+
+      <label for="phone1">Telefonszám (1)*</label>
+      <input type="text" id="phone1" required>
+
+      <label for="phone2">Telefonszám (2)</label>
+      <input type="text" id="phone2">
+
+      <label for="job">Foglalkozás, munkahely</label>
+      <input type="text" id="job">
+
+      <div class="info-box">
+        <p>Ha Ön <strong>virtuális olvasójegyet</strong> igényel, az űrlap beküldése után 2 munkanapon belül küldjük Önnek a beiratkozási díj utalásához szükséges számlát, az űrlapon megadott e-mail címre.</p>
+        <p>Ha a számlát nem az űrlapon megadott adatokkal kéri kiállítani, akkor ezt az <a href="mailto:mtak@konyvtar.mta.hu">mtak@konyvtar.mta.hu</a> e-mail címre szíveskedjék mielőbb jelezni.</p>
+        <p><strong>Virtuális olvasójegyet a beiratkozási díj beérkezése után aktiváljuk.</strong></p>
+      </div>
+
+      <div class="info-box">
+        <p>Ha Ön az <strong>előzetes online regisztrációt</strong> választotta, kérjük, az űrlap elküldése után egy héten belül keresse fel könyvtárunkat beiratkozása véglegesítéséhez.</p>
+        <p>Ehhez hozza magával a személyazonosságát és lakcímét igazoló okmányait és az esetleges kedvezményre jogosító dokumentumokat (diákigazolvány, stb.).</p>
+      </div>
+
+      <p class="note">
+        Könyvtár az Ön személyes adatait az érvényben lévő <a href="https://konyvtar.mta.hu/index.php?name=adatkezelesi_tajekoztato" target="_blank">adatvédelmi szabályzatnak</a> megfelelően tárolja és kezeli.
+        Harmadik félnek adatot nem ad át.
+      </p>
+
+      <div class="form-buttons">
+        <button type="submit">Mehet</button>
+        <button type="reset">Töröl</button>
+      </div>
+
+      <p class="note">
+        A Mehet gombra kattintva az űrlap beküldésével Ön tudomásul veszi a Könyvtár <a href="#">használati szabályzatát</a> és kijelenti, hogy azt betartja; továbbá elfogadja az adatvédelmi szabályzatot és hozzájárul adatainak kezeléséhez.
+      </p>
+    </form>
+  </div>
+</body>
+</html>
